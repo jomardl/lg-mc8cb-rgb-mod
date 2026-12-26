@@ -264,4 +264,6 @@ Worked out with Claude (Anthropic).
 
 ## Licence
 
-Public domain. Do what you like with it.
+[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). To the extent possible under law, Joe de Lange has waived all copyright and related rights to this write-up, the diagrams and the photos. Copy, modify, distribute and use it, commercially or otherwise, without asking and without credit. Full text in [LICENSE](LICENSE).
+
+This dedication covers only the material in this repository. The LG service manuals, the Philips datasheet and the forum thread listed under sources belong to their owners and are not included here.
