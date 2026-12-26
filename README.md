@@ -1,5 +1,7 @@
 # LG CT-25M60 / CT-29M60 RGB mod (chassis MC-8CB) EASY RGB MOD
 
+By Joe de Lange
+
 Adding an RGB input to an LG CRT television with AV out, **but SCART footprint on the PCB**. Rather than adding new jacks or a SCART connecter, I just repurposed the rear AV monitor-out RCA jacks. 
 
 There is no RGB mod thread, CRT Database entry or forum write-up for this chassis anywhere I could find. 
